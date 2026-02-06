@@ -1,0 +1,29 @@
+# Build output
+build/
+out/
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# CMake
+CMakeUserPresets.json
+
+# Binaries
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+
+# Packages
+*.zip
+*.7z
+
+# Runtime config (user-specific)
+*.ini
